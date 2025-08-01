@@ -1,0 +1,61 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Mangal', sans-serif;
+}
+body, html {
+  height: 100%;
+  overflow: hidden;
+  background: linear-gradient(to top, #120f2e, #4e4376);
+  color: white;
+  text-align: center;
+  position: relative;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: url('images/temple-bg.gif') no-repeat center center/cover;
+  opacity: 0.3;
+  z-index: 0;
+  animation: fadeIn 5s ease-in-out infinite alternate;
+}
+.content {
+  position: relative;
+  z-index: 2;
+  padding: 50px 20px;
+}
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ffe600;
+  animation: glow 2s ease-in-out infinite;
+}
+h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+.gods img {
+  height: 100px;
+  margin: 10px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px #fff;
+  animation: float 4s ease-in-out infinite;
+}
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 10px gold; }
+  50% { text-shadow: 0 0 20px orange; }
+}
